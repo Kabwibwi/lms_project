@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Courses</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>My Courses</h1>
+    <div class="course-container">
+        {% for enroll in enrollments %}
+            <div class="course-card">
+                <h2>{{ enroll.course.title }}</h2>
+                <p>Progress: {{ enroll.progress }}%</p>
+                {% if enroll.completed %}
+                    <a href="{% url 'certificate' enroll.id %}">Download Certificate</a>
+                {% else %}
+                    <p>Complete the course to get your certificate.</p>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

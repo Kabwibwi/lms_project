@@ -1,0 +1,97 @@
+﻿/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #2c3e50;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Page Header */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #34495e;
+}
+
+/* Course Container */
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Course Card */
+.course-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+}
+
+    .course-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .course-card img {
+        border-radius: 10px;
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+
+    .course-card h2 {
+        font-size: 1.3em;
+        margin-bottom: 10px;
+        color: #2980b9;
+    }
+
+    .course-card p {
+        font-size: 0.95em;
+        color: #555;
+        margin-bottom: 15px;
+    }
+
+    /* Buttons & Links */
+    .course-card a {
+        display: inline-block;
+        background: #2980b9;
+        color: #fff;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        font-size: 0.95em;
+        transition: background 0.3s ease;
+    }
+
+        .course-card a:hover {
+            background: #1c5985;
+        }
+
+/* Certificate Section */
+.certificate-link {
+    display: inline-block;
+    margin-top: 15px;
+    background: #27ae60;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.95em;
+}
+
+    .certificate-link:hover {
+        background: #1e8449;
+    }
